@@ -1,0 +1,37 @@
+{
+  "validUser": {
+    "username":"chandanp09093@gmail.com",
+    "password":"Test@123"
+  },
+  "invalidUser": {
+    "username":"chandanchandan09093@gmail.com",
+    "password":"#EXCELERATecdds@2025"
+  },
+  "Second_invalidUser": {
+    "username":"chandanchandan0909@gmail.com",
+    "password":"chandan"
+  },
+  "emptyUser": {
+    "username":"",
+    "password":""
+  },
+  "PI": {
+    "firstName": "chandan",
+    "LastName": "p",
+    "DateOfBirth": "1995-08-15",
+    "Gender": "Male",
+    "Phone": "9876543210",
+    "Address1": "123 Main Street",
+    "City": "Bangalore",
+    "State": "Karnataka",
+    "County": "India",
+    "ZipCode": "560001"
+  },
+  "EI": {
+    "education":"High School Student",
+    "Institution": "Excelerate University",
+    "YearOfGraduation": "2025",
+    "CurrentMajor": "Computer science",
+    "opportunityId": "#sponsor-0"
+  }
+}
